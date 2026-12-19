@@ -45,6 +45,7 @@ Tip: to create the view above, use [Arc](https://arc.net/) browser with [split v
 - [React.js — List of Conferences](https://react.dev/community/conferences)
 - [Dev.events](https://dev.events/)
 - [Confs.tech](https://confs.tech/)
+- [ConGeeks](https://congeeks.io/)
 
 <a name="conferences-q1"></a>
 ### [![Jan⋰Feb⋰Mar](https://img.shields.io/badge/Jan⋰Feb⋰Mar-gray)](#conferences-q1)
